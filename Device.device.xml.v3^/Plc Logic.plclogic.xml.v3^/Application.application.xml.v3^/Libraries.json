@@ -1,0 +1,56 @@
+{
+  "references": {
+    "Standard": {
+      "$type": "Placeholder",
+      "placeholder": "Standard",
+      "defaultResolution": "Standard, * (System)",
+      "allowUnqualifiedAccess": true
+    }
+  },
+  "placeholderOverrides": {
+    "Standard": "Standard, 3.5.22.0 (System)"
+  },
+  "v3Meta": {
+    "objectGuid": "69b25326-02e1-4190-bb8f-c26adbdef4d9"
+  },
+  "libraryParameters": {},
+  "v3SystemLibraries": [
+    {
+      "namespace": "_3S_LICENSE",
+      "libraryReference": {
+        "$type": "Placeholder",
+        "placeholder": "3SLicense",
+        "defaultResolution": "3SLicense, 0.0.0.0 (CODESYS)",
+        "resolverGuid": "97c3b452-d9fa-4ac2-9d0c-3d420aa6d95b",
+        "allowUnqualifiedAccess": true
+      }
+    },
+    {
+      "namespace": "BPLog",
+      "libraryReference": {
+        "$type": "Placeholder",
+        "placeholder": "BreakpointLogging",
+        "defaultResolution": "Breakpoint Logging Functions, * (3S - Smart Software Solutions GmbH)",
+        "allowUnqualifiedAccess": true
+      }
+    },
+    {
+      "namespace": "DED",
+      "libraryReference": {
+        "$type": "Placeholder",
+        "placeholder": "CAA Device Diagnosis",
+        "defaultResolution": "CAA Device Diagnosis, 3.5.22.0 (CAA Technical Workgroup)"
+      }
+    },
+    {
+      "namespace": "IoStandard",
+      "libraryReference": {
+        "$type": "Placeholder",
+        "placeholder": "IoStandard",
+        "defaultResolution": "IoStandard, 3.5.22.0 (System)",
+        "allowUnqualifiedAccess": true,
+        "linkAllContent": true
+      }
+    }
+  ]
+}
